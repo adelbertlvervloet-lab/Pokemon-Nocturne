@@ -45,3 +45,9 @@ No copyrighted soundtrack recordings are hosted in this repository.
 Musical references and timestamps are provided for critical and
 transformative contextual purposes.
 
+**Author’s Technical & Ethical Note on Media Format**
+
+Following rigorous technical, legal, and ethical examination, the author **does not endorse or pursue any full-length independent animated adaptation** of *POKÉMON NOCTURNE*.
+
+Beyond preserving the anatomical and painterly integrity of a novelistic-screenplay format, moving into long-form voiced animation introduces severe, disproportionate escalations—including platform-level ad-revenue entanglement (YouTube), strict European **GDPR** compliance regarding vocal biometric identification and voice-cloning risks, and complex third-party licensing chains. *POKÉMON NOCTURNE* remains strictly a non-commercial, text-and-still-image literary archive accompanied by time-coded musical score references.
+
